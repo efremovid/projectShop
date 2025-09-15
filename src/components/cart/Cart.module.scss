@@ -1,0 +1,43 @@
+.overlay {
+  position: fixed;
+  inline-size: 100%;
+  block-size: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+
+.container {
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  background: white;
+  inline-size: 90%;
+  block-size: max-content;
+  display: flex;
+  flex-direction: column;
+  font-family: WorkSans;
+  font-weight: 200;
+}
+
+.containerItem {
+  color: white;
+  display: flex;
+  padding: 20px;
+  background: rgb(87, 98, 117);
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 25px;
+  letter-spacing: 1px;
+}

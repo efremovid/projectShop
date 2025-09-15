@@ -1,0 +1,30 @@
+.container {
+  aspect-ratio: 1/1;
+  padding: 10px;
+  text-align: center;
+  align-content: center;
+  position: fixed;
+  border-radius: 5px;
+  top: 70px;
+  right: 25px;
+  background: rgb(87, 98, 117);
+  color: white;
+  font-weight: bold;
+  font-family: "WorkSansThin";
+  display: flex;
+  gap: 3px;
+}
+
+.icon {
+  inline-size: 30px;
+  filter: invert(1);
+}
+
+@media (max-width: 600px) {
+  .container {
+    top: auto;
+    bottom: 15px;
+    right: 15px;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,21 @@
+.footer {
+  font-family: WorkSansThin;
+  font-weight: bold;
+  letter-spacing: 2px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: rgb(87, 98, 117);
+  box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+.date {
+  color: white;
+  font-size: 15px;
+}
+
+.link {
+  color: white;
+  font-size: 15px;
+}

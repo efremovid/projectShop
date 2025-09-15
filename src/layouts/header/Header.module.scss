@@ -1,0 +1,27 @@
+.header {
+  font-family: WorkSansThin;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgb(87, 98, 117);
+  padding: 15px 25px 15px 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: rgb(0, 0, 0);
+  font-size: 27px;
+  color: white;
+}
+
+.link {
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+  color: white;
+}
+
+

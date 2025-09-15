@@ -1,0 +1,42 @@
+.container {
+  max-block-size: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.2);
+  font-family: WorkSans;
+  font-weight: 200;
+}
+
+.poster {
+  inline-size: 50%;
+  aspect-ratio: 1 / 1.5;
+  object-fit: contain;
+}
+
+.title {
+  font-size: 15px;
+}
+
+.item {
+  inline-size: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  button {
+    text-transform: uppercase;
+    inline-size: 100%;
+    max-inline-size: 100px;
+    padding: 7px;
+    border-radius: 5px;
+    color: white;
+    background: rgb(87, 98, 117);
+  }
+}
+
+.itemText {
+  letter-spacing: 2px;
+}
